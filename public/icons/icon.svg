@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="topGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff4444"/>
+      <stop offset="100%" style="stop-color:#cc0000"/>
+    </linearGradient>
+    <linearGradient id="bottomGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#e0e0e0"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="248" fill="#1f2937" stroke="#374151" stroke-width="8"/>
+  <!-- Top half (red) -->
+  <path d="M 48 256 A 208 208 0 0 1 464 256" fill="url(#topGrad)"/>
+  <!-- Bottom half (white) -->
+  <path d="M 48 256 A 208 208 0 0 0 464 256" fill="url(#bottomGrad)"/>
+  <!-- Center line -->
+  <rect x="48" y="246" width="416" height="20" fill="#333333"/>
+  <!-- Center button outer -->
+  <circle cx="256" cy="256" r="60" fill="#333333"/>
+  <!-- Center button middle -->
+  <circle cx="256" cy="256" r="45" fill="#ffffff" stroke="#333333" stroke-width="4"/>
+  <!-- Center button inner -->
+  <circle cx="256" cy="256" r="25" fill="#ffffff" stroke="#555555" stroke-width="3"/>
+  <!-- Shine effect -->
+  <ellipse cx="180" cy="180" rx="60" ry="30" fill="rgba(255,255,255,0.2)" transform="rotate(-30 180 180)"/>
+</svg>
